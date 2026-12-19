@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @wangchaozhi
 - 👀 主营Golang
-- 🌱 会C#,Python,正在建设中的语言:C++,,Rust
+- 🌱 会C#,Python,正在建设中的语言:C++,Rust
 - 📫 foxflysky@foxmail.com
 
 <!---
