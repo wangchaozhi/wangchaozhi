@@ -1,10 +1,11 @@
-### Hi, I'm Wang Chaozhi (`@wangchaozhi`) 👋
+### 你好，我是王超智 (`@wangchaozhi`) 👋
 
-Software engineer based in Shanghai, building fast, lightweight native tools and backend systems (**Go · C++ · Rust · C# · Python**).
+坐标上海的软件工程师，热爱打造轻快好用的原生桌面工具与后端系统（**Go · C++ · Rust · C# · Python**）。  
+<sub>Software engineer based in Shanghai, building fast, lightweight native tools and backend systems.</sub>
 
 ---
 
-### 🍬 Featured Project
+### 📌 主打开源项目 / Featured Project
 
 <table>
   <tr>
@@ -14,8 +15,8 @@ Software engineer based in Shanghai, building fast, lightweight native tools and
       </a>
     </td>
     <td>
-      <strong><a href="https://github.com/wangchaozhi/SnapPin">SnapPin</a></strong> — Free, Open-Source (GPL-3.0) Native C++ Alternative to Snipaste &amp; PixPin<br/>
-      <sub>Screenshot · Pin to Screen · 30fps Scrolling Capture · Hardware MP4/GIF Recorder · Offline PP-OCRv5 &amp; Translation (Windows / macOS / Linux)</sub><br/><br/>
+      <strong><a href="https://github.com/wangchaozhi/SnapPin">SnapPin</a></strong> — 免费开源跨平台截图、贴图、长截图、录屏与离线 OCR 翻译工具（Snipaste &amp; PixPin 替代）<br/>
+      <sub>Free, Open-Source (GPL-3.0) Native C++ Screenshot, Pin, 30fps Scrolling Capture, MP4/GIF Recorder &amp; Offline OCR for Windows / macOS / Linux</sub><br/><br/>
       <a href="https://github.com/wangchaozhi/SnapPin/releases/latest"><img src="https://img.shields.io/github/v/release/wangchaozhi/SnapPin?color=007aff&label=Download" alt="Release"/></a>
       <a href="https://github.com/wangchaozhi/SnapPin/stargazers"><img src="https://img.shields.io/github/stars/wangchaozhi/SnapPin?style=flat&color=f59e0b" alt="Stars"/></a>
       <a href="https://github.com/wangchaozhi/SnapPin/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3"/></a>
@@ -25,8 +26,8 @@ Software engineer based in Shanghai, building fast, lightweight native tools and
 
 ---
 
-### 📫 Connect
+### 📫 联系我 / Connect
 
-- 🌐 Website: [www.wangchaozhi.cn](https://www.wangchaozhi.cn)
-- 𝕏 Twitter / X: [@Mr_Master_W](https://x.com/Mr_Master_W)
-- ✉️ Email: foxflysky@foxmail.com
+- 🌐 个人网站：[www.wangchaozhi.cn](https://www.wangchaozhi.cn)
+- 𝕏 Twitter / X：[@Mr_Master_W](https://x.com/Mr_Master_W)
+- ✉️ 邮箱：foxflysky@foxmail.com
