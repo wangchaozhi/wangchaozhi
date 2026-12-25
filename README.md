@@ -9,16 +9,16 @@ Software engineer based in Shanghai, building fast, lightweight native tools and
 <table>
   <tr>
     <td width="96" align="center">
-      <a href="https://github.com/wangchaozhi/PinCut">
-        <img src="https://raw.githubusercontent.com/wangchaozhi/PinCut/main/resources/icons/png/snappin-256.png" width="72" height="72" alt="PinCut" />
+      <a href="https://github.com/wangchaozhi/SnapPin">
+        <img src="https://raw.githubusercontent.com/wangchaozhi/SnapPin/main/resources/icons/png/snappin-256.png" width="72" height="72" alt="SnapPin" />
       </a>
     </td>
     <td>
-      <strong><a href="https://github.com/wangchaozhi/PinCut">PinCut</a></strong> — Free, Open-Source (GPL-3.0) Native C++ Alternative to Snipaste &amp; PixPin<br/>
+      <strong><a href="https://github.com/wangchaozhi/SnapPin">SnapPin</a></strong> — Free, Open-Source (GPL-3.0) Native C++ Alternative to Snipaste &amp; PixPin<br/>
       <sub>Screenshot · Pin to Screen · 30fps Scrolling Capture · Hardware MP4/GIF Recorder · Offline PP-OCRv5 &amp; Translation (Windows / macOS / Linux)</sub><br/><br/>
-      <a href="https://github.com/wangchaozhi/PinCut/releases/latest"><img src="https://img.shields.io/github/v/release/wangchaozhi/PinCut?color=007aff&label=Download" alt="Release"/></a>
-      <a href="https://github.com/wangchaozhi/PinCut/stargazers"><img src="https://img.shields.io/github/stars/wangchaozhi/PinCut?style=flat&color=f59e0b" alt="Stars"/></a>
-      <a href="https://github.com/wangchaozhi/PinCut/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3"/></a>
+      <a href="https://github.com/wangchaozhi/SnapPin/releases/latest"><img src="https://img.shields.io/github/v/release/wangchaozhi/SnapPin?color=007aff&label=Download" alt="Release"/></a>
+      <a href="https://github.com/wangchaozhi/SnapPin/stargazers"><img src="https://img.shields.io/github/stars/wangchaozhi/SnapPin?style=flat&color=f59e0b" alt="Stars"/></a>
+      <a href="https://github.com/wangchaozhi/SnapPin/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3"/></a>
     </td>
   </tr>
 </table>
